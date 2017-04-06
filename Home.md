@@ -13,9 +13,9 @@
     2. PostOrderPrint ******DONE******
     3. InOrderPrint  ******DONE******
 ***
-5. PtrToSuccessor
+5. PtrToSuccessor ******DONE******
 ***
-6. iterative Ancestors function
+6. iterative Ancestors function ******DONE******
 ***
 7. MirrorImage
 ***
