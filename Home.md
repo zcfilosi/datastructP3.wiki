@@ -26,5 +26,5 @@
 
 ***
 currently working on maketree function. 
-working on MirrorTree - Kyle
+working on MirrorImage - Kyle
 
