@@ -17,7 +17,7 @@
 ***
 6. iterative Ancestors function ******DONE******
 ***
-7. MirrorImage
+7. MirrorImage ******DONE******
 ***
 8. MakeTree
 ***
